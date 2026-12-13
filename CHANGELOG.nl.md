@@ -5,6 +5,16 @@
 Alle relevante wijzigingen aan deze integratie staan hier gedocumenteerd. De indeling volgt
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.2.1]
+
+### Gewijzigd
+
+- De minimaal vereiste `myskoda`-versie is verhoogd van 2.17.0 naar 2.17.3 (de meest recente
+  release op het moment van schrijven) om upstream-fixes mee te nemen. Let op:
+  `myskoda` zelf heeft een end-of-life-melding voor de oudere, unofficial API van Škoda — een
+  toekomstige release van deze integratie zal waarschijnlijk moeten overstappen op een client
+  voor de nieuwe officiële publieke API.
+
 ## [0.2.0]
 
 ### Toegevoegd
